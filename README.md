@@ -51,7 +51,8 @@ I'm a Machine Learning Engineer focused on Natural Language Processing and large
 <img src="https://skillicons.dev/icons?i=vscode" width="48"/><br><sub><b>VS Code</b></sub>
 </td>
 <td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=n8n" width="48"/><br><sub><b>n8n</b></sub>
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/n8n.svg" width="48"/><br>
+  <sub><b>n8n</b></sub>
 </td>
 </tr>
 </table>
